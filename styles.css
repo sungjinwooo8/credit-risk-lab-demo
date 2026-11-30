@@ -4,3 +4,5 @@
 .section-intro{color:var(--muted);max-width:690px;margin:0 0 16px}.raised{color:var(--orange)}.lowered{color:var(--accent)}
 
 .score-source{border-top:1px solid var(--line);margin-top:22px;padding-top:15px;font-size:.87rem}.score-source h4{margin:0 0 5px;font-size:.95rem}.score-source p{margin:0 0 7px}.score-source code{overflow-wrap:anywhere}
+
+.live-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px}.live-fields input{display:block;width:100%;font:inherit;color:var(--text);background:#0d191c;border:1px solid #526866;border-radius:7px;padding:8px;margin-top:4px}.card #live-result{font-size:1.4rem;color:var(--accent);font-weight:700;margin-top:14px}
